@@ -1,0 +1,195 @@
+city,temp,humidity,weather,timestamp
+New York,25.07,46,broken clouds,2025-09-01 00:25:30.779003
+Los Angeles,36.17,35,clear sky,2025-09-01 00:25:30.780030
+Chicago,24.34,54,clear sky,2025-09-01 00:25:30.780030
+Houston,25.36,92,overcast clouds,2025-09-01 00:25:30.780030
+Phoenix,41.03,17,clear sky,2025-09-01 00:25:30.783517
+Philadelphia,25.04,42,overcast clouds,2025-09-01 00:25:30.783517
+San Antonio,31.46,51,overcast clouds,2025-09-01 00:25:30.781030
+San Diego,35.68,49,scattered clouds,2025-09-01 00:25:30.783517
+Dallas,29.51,69,overcast clouds,2025-09-01 00:25:30.781030
+San Jose,35.34,22,overcast clouds,2025-09-01 00:25:30.780030
+Austin,29.5,72,overcast clouds,2025-09-01 00:25:30.783517
+Jacksonville,27.99,87,broken clouds,2025-09-01 00:25:30.781030
+Fort Worth,29.18,67,broken clouds,2025-09-01 00:25:30.783517
+Columbus,25.18,42,clear sky,2025-09-01 00:25:30.781030
+Charlotte,25.01,61,overcast clouds,2025-09-01 00:25:30.779003
+San Francisco,34.94,36,broken clouds,2025-09-01 00:25:30.781030
+Indianapolis,25.12,43,clear sky,2025-09-01 00:25:30.783517
+Seattle,22.86,71,broken clouds,2025-09-01 00:25:30.781030
+Denver,26.98,30,clear sky,2025-09-01 00:25:30.788982
+Washington,23.88,33,overcast clouds,2025-09-01 00:25:30.790511
+Boston,24.3,48,clear sky,2025-09-01 00:25:30.789493
+El Paso,30.21,42,overcast clouds,2025-09-01 00:25:30.781030
+Nashville,29.82,33,overcast clouds,2025-09-01 00:25:30.789493
+Detroit,23.79,49,clear sky,2025-09-01 00:25:30.785845
+Oklahoma City,27.45,70,overcast clouds,2025-09-01 00:25:30.801191
+Portland,27.1,57,overcast clouds,2025-09-01 00:25:30.783517
+Las Vegas,39.0,16,clear sky,2025-09-01 00:25:30.785845
+Memphis,31.3,33,broken clouds,2025-09-01 00:25:30.791188
+Louisville,26.84,37,overcast clouds,2025-09-01 00:25:30.801191
+Baltimore,25.18,45,scattered clouds,2025-09-01 00:25:30.783517
+Milwaukee,23.98,56,broken clouds,2025-09-01 00:25:30.792652
+Albuquerque,29.67,32,overcast clouds,2025-09-01 00:25:30.790511
+Tucson,37.63,21,few clouds,2025-09-01 00:25:30.783517
+Fresno,37.27,25,few clouds,2025-09-01 00:25:30.789493
+Mesa,40.67,16,clear sky,2025-09-01 00:25:30.783517
+Sacramento,36.85,18,few clouds,2025-09-01 00:25:30.791820
+Atlanta,26.82,52,overcast clouds,2025-09-01 00:25:30.787561
+Kansas City,23.52,70,overcast clouds,2025-09-01 00:25:30.791820
+Colorado Springs,25.09,33,scattered clouds,2025-09-01 00:25:30.785022
+Miami,27.84,84,moderate rain,2025-09-01 00:25:30.783517
+Raleigh,25.44,52,scattered clouds,2025-09-01 00:25:30.783517
+Omaha,19.8,93,moderate rain,2025-09-01 00:25:30.783517
+Long Beach,36.77,40,clear sky,2025-09-01 00:25:30.783517
+Virginia Beach,23.58,62,overcast clouds,2025-09-01 00:25:30.785022
+Oakland,23.25,46,clear sky,2025-09-01 00:25:30.790511
+Minneapolis,25.19,53,clear sky,2025-09-01 00:25:30.788982
+Tulsa,26.21,78,broken clouds,2025-09-01 00:25:30.789493
+Arlington,29.1,68,overcast clouds,2025-09-01 00:25:30.785022
+Tampa,29.76,75,few clouds,2025-09-01 00:25:30.792652
+New Orleans,30.79,60,overcast clouds,2025-09-01 00:25:30.789493
+Wichita,25.47,72,scattered clouds,2025-09-01 00:25:30.789493
+Cleveland,23.62,61,clear sky,2025-09-01 00:25:30.788982
+Bakersfield,36.98,23,broken clouds,2025-09-01 00:25:30.790511
+Aurora,26.55,30,clear sky,2025-09-01 00:25:30.788982
+Anaheim,36.7,39,clear sky,2025-09-01 00:25:30.789493
+Honolulu,27.06,71,overcast clouds,2025-09-01 00:25:30.788982
+Santa Ana,36.71,40,clear sky,2025-09-01 00:25:30.785022
+Riverside,34.68,21,clear sky,2025-09-01 00:25:30.785022
+Corpus Christi,33.36,56,overcast clouds,2025-09-01 00:25:30.789493
+Lexington,26.04,28,scattered clouds,2025-09-01 00:25:30.788982
+Henderson,39.59,17,clear sky,2025-09-01 00:25:30.788982
+Stockton,36.47,19,scattered clouds,2025-09-01 00:25:30.783517
+Saint Paul,25.23,55,clear sky,2025-09-01 00:25:30.791820
+Cincinnati,25.87,39,clear sky,2025-09-01 00:25:30.785022
+St. Louis,26.84,49,overcast clouds,2025-09-01 00:25:30.790511
+Pittsburgh,24.73,36,clear sky,2025-09-01 00:25:30.788982
+Greensboro,24.72,54,clear sky,2025-09-01 00:25:30.792652
+Lincoln,19.52,91,overcast clouds,2025-09-01 00:25:30.791188
+Anchorage,13.33,69,overcast clouds,2025-09-01 00:25:30.788982
+Plano,29.16,68,broken clouds,2025-09-01 00:25:30.785845
+Orlando,29.16,78,overcast clouds,2025-09-01 00:25:30.791820
+Irvine,36.79,39,clear sky,2025-09-01 00:25:30.779003
+Newark,24.86,43,broken clouds,2025-09-01 00:25:30.789493
+Toledo,24.04,48,clear sky,2025-09-01 00:25:30.789493
+Durham,25.34,53,scattered clouds,2025-09-01 00:25:30.779003
+Chula Vista,35.59,50,few clouds,2025-09-01 00:25:30.788982
+Fort Wayne,24.25,44,clear sky,2025-09-01 00:25:30.801191
+Jersey City,25.09,45,broken clouds,2025-09-01 00:25:30.790511
+St. Petersburg,29.74,74,clear sky,2025-09-01 00:25:30.791188
+Laredo,36.48,29,clear sky,2025-09-01 00:25:30.792652
+Madison,29.5,42,scattered clouds,2025-09-01 00:25:30.785845
+Chandler,40.75,17,clear sky,2025-09-01 00:25:30.779003
+Buffalo,23.03,48,clear sky,2025-09-01 00:25:30.789493
+Lubbock,28.74,46,broken clouds,2025-09-01 00:25:30.791188
+Scottsdale,40.66,16,clear sky,2025-09-01 00:25:30.785022
+Reno,30.32,19,clear sky,2025-09-01 00:25:30.785022
+Glendale,40.97,17,clear sky,2025-09-01 00:25:30.789493
+Gilbert,40.7,17,clear sky,2025-09-01 00:25:30.790511
+North Las Vegas,38.93,16,clear sky,2025-09-01 00:25:30.783517
+Norfolk,23.91,48,clear sky,2025-09-01 00:25:30.790511
+Chesapeake,24.51,52,overcast clouds,2025-09-01 00:25:30.783517
+Garland,29.25,69,broken clouds,2025-09-01 00:25:30.783517
+Irving,29.35,68,overcast clouds,2025-09-01 00:25:30.801191
+Hialeah,28.02,81,light rain,2025-09-01 00:25:30.788982
+Fremont,35.41,25,overcast clouds,2025-09-01 00:25:30.783517
+Boise,34.94,19,few clouds,2025-09-01 00:25:30.783517
+Richmond,24.78,44,broken clouds,2025-09-01 00:25:30.783517
+New York,25.07,46,broken clouds,2025-09-01 00:28:07.763089
+Los Angeles,36.17,35,clear sky,2025-09-01 00:28:07.756056
+Chicago,24.34,54,clear sky,2025-09-01 00:28:07.764090
+Houston,25.36,92,overcast clouds,2025-09-01 00:28:07.758582
+Phoenix,41.03,17,clear sky,2025-09-01 00:28:07.764090
+Philadelphia,25.04,42,overcast clouds,2025-09-01 00:28:07.764090
+San Antonio,31.46,51,overcast clouds,2025-09-01 00:28:07.756056
+San Diego,35.68,49,scattered clouds,2025-09-01 00:28:07.755055
+Dallas,29.51,69,overcast clouds,2025-09-01 00:28:07.763089
+San Jose,35.34,22,overcast clouds,2025-09-01 00:28:07.763089
+Austin,29.5,72,overcast clouds,2025-09-01 00:28:07.763089
+Jacksonville,27.99,87,broken clouds,2025-09-01 00:28:07.763089
+Fort Worth,29.18,67,broken clouds,2025-09-01 00:28:07.763089
+Columbus,25.18,42,clear sky,2025-09-01 00:28:07.763089
+Charlotte,25.01,61,overcast clouds,2025-09-01 00:28:07.754047
+San Francisco,34.94,36,broken clouds,2025-09-01 00:28:07.758582
+Indianapolis,25.12,43,clear sky,2025-09-01 00:28:07.763089
+Seattle,22.86,71,broken clouds,2025-09-01 00:28:07.758582
+Denver,26.98,30,clear sky,2025-09-01 00:28:07.761583
+Washington,23.88,33,overcast clouds,2025-09-01 00:28:07.754047
+Boston,24.3,48,clear sky,2025-09-01 00:28:07.754047
+El Paso,30.21,42,overcast clouds,2025-09-01 00:28:07.763089
+Nashville,29.82,33,overcast clouds,2025-09-01 00:28:07.760591
+Detroit,23.79,49,clear sky,2025-09-01 00:28:07.758582
+Oklahoma City,27.45,70,overcast clouds,2025-09-01 00:28:07.755055
+Portland,27.1,57,overcast clouds,2025-09-01 00:28:07.763089
+Las Vegas,39.0,16,clear sky,2025-09-01 00:28:07.763089
+Memphis,31.3,33,broken clouds,2025-09-01 00:28:07.755055
+Louisville,26.84,37,overcast clouds,2025-09-01 00:28:07.761583
+Baltimore,25.18,45,scattered clouds,2025-09-01 00:28:07.758582
+Milwaukee,23.98,56,broken clouds,2025-09-01 00:28:07.763089
+Albuquerque,29.67,32,overcast clouds,2025-09-01 00:28:07.758582
+Tucson,37.63,21,few clouds,2025-09-01 00:28:07.760591
+Fresno,37.27,25,few clouds,2025-09-01 00:28:07.755055
+Mesa,40.67,16,clear sky,2025-09-01 00:28:07.762584
+Sacramento,36.85,18,few clouds,2025-09-01 00:28:07.760591
+Atlanta,26.82,52,overcast clouds,2025-09-01 00:28:07.763089
+Kansas City,23.52,70,overcast clouds,2025-09-01 00:28:07.758582
+Colorado Springs,25.09,33,scattered clouds,2025-09-01 00:28:07.756056
+Miami,27.84,84,moderate rain,2025-09-01 00:28:07.761583
+Raleigh,25.44,52,scattered clouds,2025-09-01 00:28:07.764090
+Omaha,19.8,93,moderate rain,2025-09-01 00:28:07.764090
+Long Beach,36.77,40,clear sky,2025-09-01 00:28:07.756056
+Virginia Beach,23.58,62,overcast clouds,2025-09-01 00:28:07.764090
+Oakland,23.25,46,clear sky,2025-09-01 00:28:07.756056
+Minneapolis,25.19,53,clear sky,2025-09-01 00:28:07.756056
+Tulsa,26.21,78,broken clouds,2025-09-01 00:28:07.757569
+Arlington,29.1,68,overcast clouds,2025-09-01 00:28:07.758582
+Tampa,29.76,75,few clouds,2025-09-01 00:28:07.764090
+New Orleans,30.79,60,overcast clouds,2025-09-01 00:28:07.758582
+Wichita,25.47,72,scattered clouds,2025-09-01 00:28:07.758582
+Cleveland,23.62,61,clear sky,2025-09-01 00:28:07.763089
+Bakersfield,36.98,23,broken clouds,2025-09-01 00:28:07.760591
+Aurora,26.55,30,clear sky,2025-09-01 00:28:07.761583
+Anaheim,36.7,39,clear sky,2025-09-01 00:28:07.764090
+Honolulu,27.06,71,overcast clouds,2025-09-01 00:28:07.756056
+Santa Ana,36.71,40,clear sky,2025-09-01 00:28:07.764090
+Riverside,34.68,21,clear sky,2025-09-01 00:28:07.763089
+Corpus Christi,33.36,56,overcast clouds,2025-09-01 00:28:07.764090
+Lexington,26.04,28,scattered clouds,2025-09-01 00:28:07.755055
+Henderson,39.59,17,clear sky,2025-09-01 00:28:07.764090
+Stockton,36.47,19,scattered clouds,2025-09-01 00:28:07.764090
+Saint Paul,25.23,55,clear sky,2025-09-01 00:28:07.755055
+Cincinnati,25.87,39,clear sky,2025-09-01 00:28:07.763089
+St. Louis,26.84,49,overcast clouds,2025-09-01 00:28:07.763089
+Pittsburgh,24.73,36,clear sky,2025-09-01 00:28:07.756056
+Greensboro,24.72,54,clear sky,2025-09-01 00:28:07.764090
+Lincoln,19.52,91,overcast clouds,2025-09-01 00:28:07.763089
+Anchorage,13.33,69,overcast clouds,2025-09-01 00:28:07.761583
+Plano,29.16,68,broken clouds,2025-09-01 00:28:07.763089
+Orlando,29.16,78,overcast clouds,2025-09-01 00:28:07.760591
+Irvine,36.79,39,clear sky,2025-09-01 00:28:07.754047
+Newark,24.86,43,broken clouds,2025-09-01 00:28:07.755055
+Toledo,24.04,48,clear sky,2025-09-01 00:28:07.756056
+Durham,25.34,53,scattered clouds,2025-09-01 00:28:07.760591
+Chula Vista,35.59,50,few clouds,2025-09-01 00:28:07.760591
+Fort Wayne,24.25,44,clear sky,2025-09-01 00:28:07.761583
+Jersey City,25.09,45,broken clouds,2025-09-01 00:28:07.755055
+St. Petersburg,29.74,74,clear sky,2025-09-01 00:28:07.754047
+Laredo,36.48,29,clear sky,2025-09-01 00:28:07.757569
+Madison,29.5,42,scattered clouds,2025-09-01 00:28:07.757569
+Chandler,40.75,17,clear sky,2025-09-01 00:28:07.758582
+Buffalo,23.03,48,clear sky,2025-09-01 00:28:07.758582
+Lubbock,28.74,46,broken clouds,2025-09-01 00:28:07.761583
+Scottsdale,40.66,16,clear sky,2025-09-01 00:28:07.761583
+Reno,30.32,19,clear sky,2025-09-01 00:28:07.758582
+Glendale,40.97,17,clear sky,2025-09-01 00:28:07.763089
+Gilbert,40.7,17,clear sky,2025-09-01 00:28:07.763089
+North Las Vegas,38.93,16,clear sky,2025-09-01 00:28:07.755055
+Norfolk,23.91,48,clear sky,2025-09-01 00:28:07.756056
+Chesapeake,24.51,52,overcast clouds,2025-09-01 00:28:07.763089
+Garland,29.25,69,broken clouds,2025-09-01 00:28:07.758582
+Irving,29.35,68,overcast clouds,2025-09-01 00:28:07.758582
+Hialeah,28.02,81,light rain,2025-09-01 00:28:07.757569
+Fremont,35.41,25,overcast clouds,2025-09-01 00:28:07.756056
+Boise,34.94,19,few clouds,2025-09-01 00:28:07.758582
+Richmond,24.78,44,broken clouds,2025-09-01 00:28:07.757569
